@@ -51,14 +51,14 @@ GitHub Pages already serves over HTTPS. A `.nojekyll` file is not needed, since 
 Search for `<` placeholders and `TODO` comments. By file:
 
 **index.html**
-- `<store link>`: Google Play button `href`. When the store page is live, also remove `aria-disabled="true"` and change "Coming soon to" to "Get it on" (or "Pre-register on").
+- Done: the Google Play button links to https://play.google.com/store/apps/details?id=com.looseleaflabs.boltway (live since December 2026).
 - `<newsletter form action URL>`: sign-up form `action`. Paste the form endpoint from your newsletter provider, and match the email field name and any hidden fields from their embed code.
 - `<contact email>`: footer contact (make it a `mailto:` link).
 - `<X handle>`, `<Bluesky handle>`, `<TikTok handle>`, `<YouTube handle>`: footer social links.
 - Head: once the site address is known, make `og:image` / `twitter:image` absolute (`https://<website>/assets/social-card.png`) and add `<link rel="canonical">` and `og:url`. Some sites ignore relative image URLs in link previews.
 
 **press/index.html**
-- Fact sheet: `<city, country>`, `<launch date>`, `<website>`, `<store link>`, `<press email>`, `<X / Bluesky / TikTok / YouTube handles>`.
+- Fact sheet: `<city, country>`, `<X / Bluesky / TikTok / YouTube handles>`.
 - About Loose Leaf Labs: `<city, country>` and the studio bio placeholder.
 - Trailer: `<trailer link>` and `<clips link>` (or delete the clips sentence).
 - Press contact: `<press email>`, `<website>`, social handles.

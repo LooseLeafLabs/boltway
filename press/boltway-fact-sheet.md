@@ -10,16 +10,16 @@
 | Based in | `<city, country>` |
 | Platform | Android (Google Play), phones and tablets, portrait |
 | Engine | Godot |
-| Release date | `<launch date>` |
+| Release date | December 2026 (Android), out now |
 | Price | Free, with optional ads |
 | In-app purchases | None |
 | Languages | English |
 | Genre | Real-time deckbuilding runner |
 | Play time | Short runs, from a few minutes; daily and weekly challenge runs |
-| Website | `<website>` |
-| Store page | `<store link>` |
-| Press kit | `<press kit link>` |
-| Press contact | `<press email>` |
+| Website | https://looseleaflabs.github.io/boltway/ |
+| Store page | https://play.google.com/store/apps/details?id=com.looseleaflabs.boltway |
+| Press kit | https://looseleaflabs.github.io/boltway/press/ |
+| Press contact | looseleaflabsdev@gmail.com |
 | Social | `<X / Bluesky / TikTok / YouTube handles>` |
 
 ## Short description (about 50 words)
